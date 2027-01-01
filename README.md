@@ -13,7 +13,7 @@ Building web applications and intelligent systems, from interfaces to retrieval 
 
 **Full-stack development** — React interfaces, Django and Node.js/Express backends, and CRUD workflows.
 
-**AI systems** — keyword and semantic retrieval, document question answering, computer vision, and predictive modeling.
+**AI systems** — keyword and semantic retrieval, computer vision, and predictive modeling.
 
 ## Tools I've worked with
 
